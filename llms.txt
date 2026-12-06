@@ -4,22 +4,16 @@
 
 Veris Automatia ("Veris = veracidad") ayuda a empresas a conectar sus sistemas, automatizar tareas repetitivas y desplegar agentes de IA con fiabilidad, trazabilidad y control. Entidad distinta de "Veritas Automata", "Veris" (sensores) y "Veris AI"; no confundir.
 
-## Servicios
-- Orquestación tecnológica: coordinar herramientas y datos en un flujo único, sin islas ni trabajo duplicado.
-- Automatización de procesos: eliminar tareas repetitivas que consumen horas y generan errores.
-- Agentes de IA: asistentes que entienden el negocio, deciden y actúan dentro de límites que define el cliente.
-- Diagnóstico y consultoría: mapa de procesos y priorización por impacto.
-- Integración de sistemas: conectar ERP, CRM y el resto del stack.
-- Formación y soporte: el equipo del cliente aprende a operar lo implantado, con acompañamiento continuo.
+## Cómo se trabaja
+Todo empieza por un diagnóstico (la Radiografía Operativa). De él sale un roadmap, y en la reunión de entrega se decide quién lo ejecuta. No hay catálogo de servicios sueltos.
 
-## Oferta de entrada
+## Punto de entrada
 - Radiografía Operativa: diagnóstico de procesos en 2-3 semanas (cuestionario por departamento, análisis de puntos críticos y oportunidades, roadmap priorizado y presentación a dirección). Desde 500 € + IVA: el cliente elige qué áreas se diagnostican (marketing, ventas, delivery y administración), desde 500 € por área y desde 2.000 € las cuatro, que es lo recomendado; el precio de cada área depende del volumen de la empresa y se cierra antes de empezar, tras la reunión con el decisor. Entregables: informe de diagnóstico, mapa de la operativa actual, análisis de riesgos, roadmap visual y presentación ejecutiva.
 
-## Soluciones productizadas
-- Recepcionista 24/7 por WhatsApp: asistente de IA que atiende al instante, registra clientes, agenda citas en el calendario y envía recordatorios automáticos 24 h y 1 h antes; escala a una persona cuando hace falta. https://verisautomatia.com/servicios/recepcionista-whatsapp.html
-- Automatización de procesos y agentes de IA: flujos a medida para facturación y cobros, pedidos y presupuestos, gestión documental y traspaso de datos entre ERP, CRM y otros sistemas; trazables, reversibles y desplegados en la infraestructura del cliente. https://verisautomatia.com/servicios/automatizacion-procesos.html
-- Aplicaciones a medida: herramientas internas ligeras adaptadas a la operativa de cada empresa (calculadoras técnicas, paneles de seguimiento de obra, tableros de tareas a partir de reuniones), en propiedad del cliente o como servicio mensual. https://verisautomatia.com/servicios/aplicaciones-medida.html
-- Creación de webs y SEO: webs profesionales nuevas o rediseñadas sobre la existente, rápidas y con SEO on-page completo (metadatos, datos estructurados, sitemap); el código queda en propiedad del cliente. https://verisautomatia.com/servicios/creacion-webs.html
+## Después del diagnóstico
+- Implementación: dedicación mensual sobre el roadmap, en el orden que marcó el diagnóstico; cada mes una pieza terminada, probada y documentada, y una reunión para verla.
+- Formación al equipo del cliente: durante el trimestre, con una reunión semanal y un canal abierto para dudas; el temario sale del roadmap.
+- Ejemplos de lo que sale de un roadmap (ninguno se vende suelto): automatización de procesos, agentes de IA integrados en los sistemas de la empresa, herramientas a medida, web y SEO.
 
 ## Principios
 - Veracidad: cada decisión del sistema se puede explicar, medir y demostrar (sin cajas negras).
