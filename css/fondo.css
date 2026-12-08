@@ -1,0 +1,43 @@
+/* Fondo de la casa (08/12/2026).
+   El negro plano se sustituye por un muro con grano y tres focos cálidos.
+   Lo comparten la home, la comunidad, las landings de recursos y las
+   páginas legales, para que no se note el salto al navegar entre ellas.
+
+   Las rutas son absolutas (/media/…) a propósito: esta hoja se carga
+   también desde /recursos/<nombre>/ y desde /comunidad/, donde una ruta
+   relativa no resolvería. Por eso, abierta como archivo suelto (file://)
+   no se ve la textura; hay que servirla por HTTP.
+
+   Las dos texturas son SVG que genera el navegador con feTurbulence
+   (1,5 KB las dos), no fotos. La fuerza se regula con la opacidad de
+   body::before y body::after: pasado 0.10 la web se vuelve gris y deja
+   de ser negra. */
+
+body{
+  background-color:#0C0D10;
+  background-image:
+    radial-gradient(1100px 680px at 82% -8%,  rgba(201,162,74,.10), transparent 58%),
+    radial-gradient(900px 620px at 2% 30%,    rgba(140,162,200,.05), transparent 60%),
+    radial-gradient(1200px 780px at 50% 104%, rgba(201,162,74,.06), transparent 58%);
+  background-attachment:fixed;
+}
+body::before,body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1}
+body::before{background:url('/media/muro.svg') repeat 0 0/1100px 1100px;opacity:.075}
+body::after{background:url('/media/textura.svg') repeat 0 0/320px 320px;opacity:.06}
+
+/* Con el muro detrás, una caja de fondo sólido se recorta como una
+   pegatina: se vuelven translúcidas para que la textura pase por debajo. */
+.metric,.card{background:rgba(22,24,28,.70)}
+.metric:hover,.card:hover{background:rgba(28,31,37,.82)}
+.secband{background:linear-gradient(120deg,rgba(21,23,28,.88),rgba(16,18,22,.76))}
+.radio-band{background:linear-gradient(120deg,rgba(23,25,30,.90),rgba(16,18,22,.80))}
+.radio-offer{background:rgba(22,24,28,.80)}
+.contact{background:radial-gradient(120% 120% at 50% 0%,rgba(27,31,38,.86),rgba(14,15,18,.72) 70%)}
+
+/* En móvil, un fondo fijo obliga a repintar en cada scroll (y iOS lo
+   ignora). Los focos pasan a desplazarse con la página; las dos capas de
+   textura siguen fijas, que es lo que les da el aire de muro. */
+@media(max-width:860px){
+  body{background-attachment:scroll}
+  body::before{opacity:.06}
+}

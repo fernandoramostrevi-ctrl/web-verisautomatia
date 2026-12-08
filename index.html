@@ -325,30 +325,7 @@
      movimiento propio además del circuito.
      ========================================================================= */
 
-  /* 1 · FONDO. Grano fino + manchas de muro + tres focos cálidos. Las dos
-     texturas son SVG que genera el navegador (1,2 KB las dos), no fotos. */
-  body{
-    background-color:#0C0D10;
-    background-image:
-      radial-gradient(1100px 680px at 82% -8%,  rgba(201,162,74,.10), transparent 58%),
-      radial-gradient(900px 620px at 2% 30%,    rgba(140,162,200,.05), transparent 60%),
-      radial-gradient(1200px 780px at 50% 104%, rgba(201,162,74,.06), transparent 58%);
-    background-attachment:fixed;
-  }
-  /* Las texturas van en dos capas fijas detrás del contenido, cada una con
-     su opacidad: es el dial para subirlas o bajarlas sin tocar los SVG.
-     Pasado de .10 la web se vuelve gris y deja de ser negra. */
-  body::before,body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1}
-  body::before{background:url('media/muro.svg') repeat 0 0/1100px 1100px;opacity:.075}
-  body::after{background:url('media/textura.svg') repeat 0 0/320px 320px;opacity:.06}
-  /* Con el muro detrás, un fondo sólido en las piezas las recorta como
-     pegatinas: se vuelven translúcidas para que la textura pase por debajo. */
-  .metric,.card{background:rgba(22,24,28,.70)}
-  .metric:hover,.card:hover{background:rgba(28,31,37,.82)}
-  .secband{background:linear-gradient(120deg,rgba(21,23,28,.88),rgba(16,18,22,.76))}
-  .radio-band{background:linear-gradient(120deg,rgba(23,25,30,.90),rgba(16,18,22,.80))}
-  .radio-offer{background:rgba(22,24,28,.80)}
-  .contact{background:radial-gradient(120% 120% at 50% 0%,rgba(27,31,38,.86),rgba(14,15,18,.72) 70%)}
+  /* 1 · FONDO. Vive en css/fondo.css, que comparten todas las páginas. */
 
   /* 2 · LUZ DETRÁS DE LOS TÍTULOS DE SECCIÓN. El resplandor que usa la
      referencia, a la mitad de fuerza para que no se coma el texto. */
@@ -392,14 +369,6 @@
     .card:hover::before,.metric:hover::before{opacity:1}
     .card:hover,.metric:hover{transform:scale(1.018) translateY(-3px);
       border-color:rgba(201,162,74,.40);box-shadow:0 18px 42px rgba(0,0,0,.45)}
-  }
-
-  /* En móvil, un fondo fijo obliga a repintar en cada scroll (y iOS lo
-     ignora). Los focos pasan a desplazarse con la página; las dos capas de
-     textura siguen fijas, que es lo que les da el aire de muro. */
-  @media(max-width:860px){
-    body{background-attachment:scroll}
-    body::before{opacity:.06}
   }
 
   @media(prefers-reduced-motion:reduce){
@@ -501,6 +470,7 @@
 }
 </script>
 <link rel="stylesheet" href="css/chat.css?v=4">
+<link rel="stylesheet" href="/css/fondo.css">
 </head>
 <body>
 
