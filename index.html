@@ -318,6 +318,95 @@
   .cform .ms-panel input{width:16px;height:16px;margin:0;padding:0;flex:0 0 auto;accent-color:var(--gold)}
   .cform .svc[aria-invalid="true"] .ms-btn{border-color:#e09a9a}
   .cform .form-note{font-size:12.5px;color:var(--gray);margin-top:2px}
+  /* =========================================================================
+     CAPA v2 (08/12/2026). Nada de lo de arriba se toca: esto va encima, para
+     poder quitarlo de un borrado si no convence. Tres cosas:
+     el fondo deja de ser negro plano, los títulos reciben luz, y hay
+     movimiento propio además del circuito.
+     ========================================================================= */
+
+  /* 1 · FONDO. Grano fino + manchas de muro + tres focos cálidos. Las dos
+     texturas son SVG que genera el navegador (1,2 KB las dos), no fotos. */
+  body{
+    background-color:#0C0D10;
+    background-image:
+      radial-gradient(1100px 680px at 82% -8%,  rgba(201,162,74,.10), transparent 58%),
+      radial-gradient(900px 620px at 2% 30%,    rgba(140,162,200,.05), transparent 60%),
+      radial-gradient(1200px 780px at 50% 104%, rgba(201,162,74,.06), transparent 58%);
+    background-attachment:fixed;
+  }
+  /* Las texturas van en dos capas fijas detrás del contenido, cada una con
+     su opacidad: es el dial para subirlas o bajarlas sin tocar los SVG.
+     Pasado de .10 la web se vuelve gris y deja de ser negra. */
+  body::before,body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1}
+  body::before{background:url('media/muro.svg') repeat 0 0/1100px 1100px;opacity:.075}
+  body::after{background:url('media/textura.svg') repeat 0 0/320px 320px;opacity:.06}
+  /* Con el muro detrás, un fondo sólido en las piezas las recorta como
+     pegatinas: se vuelven translúcidas para que la textura pase por debajo. */
+  .metric,.card{background:rgba(22,24,28,.70)}
+  .metric:hover,.card:hover{background:rgba(28,31,37,.82)}
+  .secband{background:linear-gradient(120deg,rgba(21,23,28,.88),rgba(16,18,22,.76))}
+  .radio-band{background:linear-gradient(120deg,rgba(23,25,30,.90),rgba(16,18,22,.80))}
+  .radio-offer{background:rgba(22,24,28,.80)}
+  .contact{background:radial-gradient(120% 120% at 50% 0%,rgba(27,31,38,.86),rgba(14,15,18,.72) 70%)}
+
+  /* 2 · LUZ DETRÁS DE LOS TÍTULOS DE SECCIÓN. El resplandor que usa la
+     referencia, a la mitad de fuerza para que no se coma el texto. */
+  .shead{position:relative}
+  .shead::before{content:"";position:absolute;left:50%;top:-34px;width:min(560px,90vw);height:240px;
+    transform:translateX(-50%);pointer-events:none;z-index:-1;
+    background:radial-gradient(ellipse at center,rgba(201,162,74,.17),transparent 68%)}
+
+  /* 3 · MOVIMIENTO. Cuatro gestos contados, no uno por sección. */
+  @keyframes v2-respira{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.07)}}
+  .hero::before{animation:v2-respira 11s ease-in-out infinite}
+
+  /* El titular entra por líneas al cargar. Una sola vez, no al hacer scroll. */
+  @keyframes v2-sube{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+  .hero .eyebrow,.hero h1,.hero p.lead,.hero .cta-row{animation:v2-sube .85s var(--ease-out) backwards}
+  .hero h1{animation-delay:.07s}
+  .hero p.lead{animation-delay:.17s}
+  .hero .cta-row{animation-delay:.25s}
+
+  /* Un brillo recorre el botón principal al pasar por encima. */
+  .btn-gold{position:relative;overflow:hidden}
+  .btn-gold::after{content:"";position:absolute;inset:0;transform:translateX(-120%);
+    background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.45) 50%,transparent 80%)}
+  @media(hover:hover) and (pointer:fine){
+    .btn-gold:hover::after{transition:transform .65s var(--ease-out);transform:translateX(120%)}
+  }
+
+  /* Las tarjetas: se adelantan un punto y un foco dorado sigue al cursor.
+     El aumento es del 1,8 %, no del 3,5 %: con el foco encendido, crecer
+     más hace que los dos efectos compitan y la tarjeta parece saltar.
+     Solo en lo que se puede pulsar o leer de un vistazo, nunca en los
+     bloques grandes (Radiografía, Seguridad), que no son pulsables.
+     Las coordenadas del foco las pone js/tarjetas.js. */
+  .card,.metric{position:relative;overflow:hidden;
+    transition:transform .35s var(--ease-out),border-color .35s var(--ease-out),
+      box-shadow .35s var(--ease-out),background .35s var(--ease-out)}
+  .card::before,.metric::before{content:"";position:absolute;inset:0;opacity:0;
+    transition:opacity .3s var(--ease-out);
+    background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),rgba(201,162,74,.17),transparent 70%)}
+  @media(hover:hover) and (pointer:fine){
+    .card:hover::before,.metric:hover::before{opacity:1}
+    .card:hover,.metric:hover{transform:scale(1.018) translateY(-3px);
+      border-color:rgba(201,162,74,.40);box-shadow:0 18px 42px rgba(0,0,0,.45)}
+  }
+
+  /* En móvil, un fondo fijo obliga a repintar en cada scroll (y iOS lo
+     ignora). Los focos pasan a desplazarse con la página; las dos capas de
+     textura siguen fijas, que es lo que les da el aire de muro. */
+  @media(max-width:860px){
+    body{background-attachment:scroll}
+    body::before{opacity:.06}
+  }
+
+  @media(prefers-reduced-motion:reduce){
+    .hero::before{animation:none}
+    .hero .eyebrow,.hero h1,.hero p.lead,.hero .cta-row{animation:none}
+    .btn-gold::after{display:none}
+  }
 </style>
 
 <!-- Datos estructurados (JSON-LD). sameAs enlaza el LinkedIn de empresa y la ficha de Google Maps
@@ -682,6 +771,7 @@
 </div></footer>
 
 <script src="js/home.js"></script>
+<script src="js/tarjetas.js" defer></script>
 <script src="js/chat.js?v=5" defer></script>
 
 <script src="js/hero.js"></script>
