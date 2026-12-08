@@ -353,23 +353,7 @@
     .btn-gold:hover::after{transition:transform .65s var(--ease-out);transform:translateX(120%)}
   }
 
-  /* Las tarjetas: se adelantan un punto y un foco dorado sigue al cursor.
-     El aumento es del 1,8 %, no del 3,5 %: con el foco encendido, crecer
-     más hace que los dos efectos compitan y la tarjeta parece saltar.
-     Solo en lo que se puede pulsar o leer de un vistazo, nunca en los
-     bloques grandes (Radiografía, Seguridad), que no son pulsables.
-     Las coordenadas del foco las pone js/tarjetas.js. */
-  .card,.metric{position:relative;overflow:hidden;
-    transition:transform .35s var(--ease-out),border-color .35s var(--ease-out),
-      box-shadow .35s var(--ease-out),background .35s var(--ease-out)}
-  .card::before,.metric::before{content:"";position:absolute;inset:0;opacity:0;
-    transition:opacity .3s var(--ease-out);
-    background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),rgba(201,162,74,.17),transparent 70%)}
-  @media(hover:hover) and (pointer:fine){
-    .card:hover::before,.metric:hover::before{opacity:1}
-    .card:hover,.metric:hover{transform:scale(1.018) translateY(-3px);
-      border-color:rgba(201,162,74,.40);box-shadow:0 18px 42px rgba(0,0,0,.45)}
-  }
+  /* El efecto de las tarjetas vive en css/tarjetas.css. */
 
   @media(prefers-reduced-motion:reduce){
     .hero::before{animation:none}
@@ -471,6 +455,7 @@
 </script>
 <link rel="stylesheet" href="css/chat.css?v=4">
 <link rel="stylesheet" href="/css/fondo.css">
+<link rel="stylesheet" href="/css/tarjetas.css">
 </head>
 <body>
 
