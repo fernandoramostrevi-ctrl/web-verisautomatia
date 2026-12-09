@@ -44,7 +44,7 @@
   @media(max-width:480px){.wrap{padding:0 16px}}
   .gold{color:var(--gold)}
   .eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 28px;border-radius:10px;font-weight:600;font-size:16px;cursor:pointer;border:1px solid transparent;font-family:inherit;
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:15px 28px;border-radius:var(--r-m);font-weight:600;font-size:16px;cursor:pointer;border:1px solid transparent;font-family:inherit;
     transition:transform .18s var(--ease-out),filter .18s var(--ease-out),box-shadow .18s var(--ease-out)}
   .btn:active{transform:scale(.97)}
   .btn:disabled{opacity:.6;cursor:wait}
@@ -74,7 +74,7 @@
   #acceso{scroll-margin-top:16px}
 
   /* qué incluye la guía */
-  .res{background:var(--surface);border:1px solid rgba(201,162,74,.35);border-radius:16px;padding:22px 22px 20px;margin-bottom:26px}
+  .res{background:var(--surface);border:1px solid rgba(201,162,74,.35);border-radius:var(--r-m);padding:22px 22px 20px;margin-bottom:26px}
   .res .tag{display:inline-block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);
     border:1px solid rgba(201,162,74,.35);border-radius:999px;padding:3px 10px;margin-bottom:12px;font-weight:600}
   .res h2{font-size:19px;font-weight:600;margin-bottom:12px}
@@ -84,13 +84,13 @@
   .list svg{flex:0 0 auto;width:20px;height:20px;stroke:var(--gold);fill:none;stroke-width:2;margin-top:2px}
 
   /* formulario */
-  .panel{background:radial-gradient(120% 120% at 50% 0%,#1b1f26,#121418 70%);border:1px solid var(--line);border-radius:20px;padding:30px 26px}
+  .panel{background:radial-gradient(120% 120% at 50% 0%,#1b1f26,#121418 70%);border:1px solid var(--line);border-radius:var(--r-l);padding:30px 26px}
   @media(max-width:480px){.panel{padding:26px 18px}}
   .panel h2{font-size:22px;font-weight:600;letter-spacing:-.01em;margin-bottom:6px}
   .panel .sub{font-size:14px;color:var(--gray);margin-bottom:20px}
   .cform{display:grid;gap:14px}
   .cform label{font-size:13px;color:var(--gray-2);display:block;margin-bottom:6px}
-  .cform input{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:10px;
+  .cform input{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);
     padding:12px 14px;color:var(--on-dark);font-family:inherit;font-size:16px;transition:border-color .2s var(--ease-out)}
   .cform input:focus{outline:none;border-color:rgba(201,162,74,.55)}
   .cform input:focus-visible{outline:2px solid rgba(201,162,74,.55);outline-offset:1px}
