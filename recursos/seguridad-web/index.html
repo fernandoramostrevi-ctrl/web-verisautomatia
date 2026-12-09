@@ -117,9 +117,17 @@
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-  <symbol id="va" viewBox="14 12 72 84">
-    <path d="M24 86 L50 22 L76 86" fill="none" stroke="#F4F2EC" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M37 60 L48 71 L72 41" fill="none" stroke="#C9A24A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Logo corregido (09/12/2026): la A mas gruesa, el check mas fino y un
+       hilo de aire entre los dos, recortado con mascara para que el hueco sea
+       transparente y valga sobre cualquier fondo. Maestro en
+       propios/verisautomatia/identidad-visual/logo/ -->
+  <mask id="va-aire">
+    <rect x="44" y="40" width="104" height="112" fill="#fff"/>
+    <path d="M77 101 L91 120 L125 89" fill="none" stroke="#000" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  </mask>
+  <symbol id="va" viewBox="44 40 104 112">
+    <path d="M60 140 L96 53 L132 140" fill="none" stroke="#F4F2EC" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" mask="url(#va-aire)"/>
+    <path d="M77 101 L91 120 L125 89" fill="none" stroke="#C9A24A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
   </symbol>
   <symbol id="ok" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
 </defs></svg>
