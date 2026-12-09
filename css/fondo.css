@@ -1,3 +1,13 @@
+/* Escala de redondeos (09/12/2026). Tres pasos con un papel cada uno,
+   en lugar de los nueve valores sueltos que habia. Aqui, porque esta hoja
+   la cargan todas las paginas.
+     s  piezas dentro de otra pieza: numeros, iconos, opciones de menu
+     m  lo que se pulsa, se escribe o es tarjeta
+     l  bloques que contienen una seccion entera
+   Se quedan fuera a proposito las formas que imitan algo real: la capsula
+   (999px) y el chat de la pagina de comunidad, que copia a WhatsApp. */
+:root{ --r-s:8px; --r-m:12px; --r-l:22px; }
+
 /* Fondo de la casa (08/12/2026).
    El negro plano se sustituye por un muro con grano y tres focos cálidos.
    Lo comparten la home, la comunidad, las landings de recursos y las

@@ -36,16 +36,16 @@
   header .wrap{display:flex;align-items:center;height:68px;max-width:1080px}
 
   main{flex:1;display:flex;align-items:center;padding:48px 0}
-  .card{background:radial-gradient(120% 120% at 50% 0%,#1b1f26,#121418 70%);border:1px solid var(--line);border-radius:22px;padding:40px 30px;text-align:center}
+  .card{background:radial-gradient(120% 120% at 50% 0%,#1b1f26,#121418 70%);border:1px solid var(--line);border-radius:var(--r-l);padding:40px 30px;text-align:center}
   @media(max-width:480px){.card{padding:32px 18px}}
   .step{display:inline-block;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:14px}
   h1{font-size:clamp(26px,4vw,36px);font-weight:600;line-height:1.15;letter-spacing:-.02em;margin-bottom:14px}
   .lead{color:var(--gray-2);font-size:16.5px;margin-bottom:22px}
   .lead strong{color:var(--on-dark);font-weight:600}
-  .aviso{background:rgba(201,162,74,.08);border:1px solid rgba(201,162,74,.35);border-radius:12px;padding:12px 14px;
+  .aviso{background:rgba(201,162,74,.08);border:1px solid rgba(201,162,74,.35);border-radius:var(--r-m);padding:12px 14px;
     color:var(--gray-2);font-size:14px;text-align:left;margin:0 auto 22px;max-width:420px}
   .aviso strong{color:var(--on-dark)}
-  .btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:380px;padding:17px 26px;border-radius:12px;
+  .btn-wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:380px;padding:17px 26px;border-radius:var(--r-m);
     background:var(--wa);color:#06210f;font-weight:700;font-size:17px;box-shadow:0 8px 24px rgba(37,211,102,.22);
     transition:transform .18s var(--ease-out),filter .18s var(--ease-out)}
   .btn-wa:active{transform:scale(.97)}
@@ -53,7 +53,7 @@
   .btn-wa svg{width:22px;height:22px;fill:currentColor}
   .steps{list-style:none;text-align:left;display:grid;gap:10px;margin:30px auto 0;max-width:420px;color:var(--gray-2);font-size:14.5px;counter-reset:s}
   .steps li{display:flex;gap:12px;counter-increment:s}
-  .steps li::before{content:counter(s);flex:0 0 auto;width:24px;height:24px;border-radius:7px;background:rgba(201,162,74,.14);
+  .steps li::before{content:counter(s);flex:0 0 auto;width:24px;height:24px;border-radius:var(--r-s);background:rgba(201,162,74,.14);
     border:1px solid rgba(201,162,74,.35);color:var(--gold);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}
   .steps strong{color:var(--on-dark);font-weight:600}
   .note{font-size:12px;color:var(--gray);margin-top:26px}
