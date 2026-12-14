@@ -48,7 +48,10 @@
 .vchat-aviso a{color:var(--gray-2,#B6BBC3)}
 
 @media (max-width:480px){
-  .vchat-launcher{right:16px;bottom:16px}
+  /* En movil el lanzador es solo el icono con su punto verde: el texto se comia el
+     boton secundario del hero. El nombre accesible lo da el aria-label del boton. */
+  .vchat-launcher{right:16px;bottom:16px;gap:0;padding:7px}
+  .vchat-launcher-txt{display:none}
   .vchat-panel{right:0;bottom:0;width:100vw;height:100dvh;border-radius:0;border:0}
 }
 @media (prefers-reduced-motion:reduce){.vchat-launcher{transition:none}}
