@@ -155,6 +155,7 @@
       <li><a href="#asistente">Asistente de chat con inteligencia artificial</a></li>
       <li><a href="#recursos">Recursos gratuitos y grupo de WhatsApp</a></li>
       <li><a href="#agenda">Reserva de llamadas con la agenda de citas</a></li>
+      <li><a href="#asistentes-correo">Asistentes de inteligencia artificial para el correo y la agenda</a></li>
       <li><a href="#menores">Menores de edad</a></li>
       <li><a href="#cambios">Cambios en esta política</a></li>
     </ol>
@@ -289,7 +290,7 @@
   <p>El sitio incluye un asistente de chat que responde dudas generales sobre Veris Automatia y sus servicios. Es un sistema automático basado en un modelo de lenguaje: puede equivocarse, y sus respuestas no son una oferta ni un compromiso contractual.</p>
   <ul>
     <li><strong>Qué se trata:</strong> el texto que escribes en el chat y un identificador aleatorio de sesión generado en tu navegador, que no te identifica. <strong>No te pedimos datos personales</strong> y te pedimos que no los incluyas; si quieres que te contactemos, usa el formulario.</li>
-    <li><strong>Cómo se procesa:</strong> tu mensaje se envía por HTTPS, a través de la red de Cloudflare, a la instancia propia de <em>n8n</em>, que aplica filtros automáticos (longitud, límite de mensajes, bloqueo de datos bancarios y claves) y lo remite a <strong>OpenAI</strong> (OpenAI, L.L.C., Estados Unidos) a través de su API para generar la respuesta.</li>
+    <li><strong>Cómo se procesa:</strong> tu mensaje se envía por HTTPS, a través de la red de Cloudflare, a la instancia propia de <em>n8n</em>, que aplica filtros automáticos (longitud, límite de mensajes, bloqueo de datos bancarios y claves) y lo remite a <strong>OpenAI</strong> (OpenAI Ireland Ltd., con tratamiento en Estados Unidos) a través de su API para generar la respuesta.</li>
     <li><strong>Finalidad y base jurídica:</strong> responder a tu consulta, a petición tuya — artículo 6.1.b) del RGPD (medidas precontractuales a solicitud del interesado) y nuestro interés legítimo en atender consultas de forma ágil — artículo 6.1.f).</li>
     <li><strong>Conservación:</strong> no guardamos un historial de las conversaciones. Para dar coherencia a la charla, el servidor mantiene en memoria los últimos mensajes de la sesión, que se pierden al reiniciarse el servicio. Si una petición falla, el registro técnico del error, que puede contener el mensaje, se elimina automáticamente en un plazo aproximado de dos semanas. El contador de mensajes por sesión, que solo contiene el identificador aleatorio, se purga periódicamente.</li>
     <li><strong>OpenAI</strong> trata el contenido como encargado del tratamiento, conforme a sus condiciones para clientes de la API: no lo utiliza para entrenar sus modelos y puede conservarlo hasta 30 días para prestar el servicio y detectar usos abusivos, tras los cuales lo elimina salvo obligación legal de conservarlo. Su tratamiento implica una transferencia internacional de datos (ver apartado 6).</li>
@@ -330,11 +331,25 @@
   <p>Puedes cancelar la cita, retirar tu consentimiento a la grabación o pedir la supresión de tus datos en cualquier momento escribiendo a <a href="mailto:vaia@verisautomatia.com">vaia@verisautomatia.com</a>.</p>
 
   <!-- 14 -->
-  <h2 id="menores">14. Menores de edad</h2>
-  <p>Este sitio web y sus servicios están dirigidos a empresas y profesionales. No están destinados a menores de edad y no recogemos datos de menores de forma consciente. Si crees que un menor nos ha facilitado datos personales, contáctanos en <a href="mailto:vaia@verisautomatia.com">vaia@verisautomatia.com</a> y los suprimiremos.</p>
+  <h2 id="asistentes-correo">14. Asistentes de inteligencia artificial para el correo y la agenda</h2>
+  <p>Para gestionar el correo, la agenda y el registro de contactos, el responsable utiliza asistentes propios que se apoyan en modelos de inteligencia artificial. Si nos escribes, tienes una cita con nosotros o figuras en nuestro registro de contactos, este es el tratamiento:</p>
+  <ul>
+    <li><strong>Cuándo se usan:</strong> solo cuando el responsable se lo pide, por ejemplo para buscar un correo, resumirlo, preparar una respuesta o consultar la agenda. No analizan de forma continua todo el correo que recibimos.</li>
+    <li><strong>Datos:</strong> los necesarios para cada petición: remitente, destinatarios, asunto, fecha y un extracto o el principio del texto del correo; los datos de la cita; o los datos de tu ficha de contacto (nombre, empresa, correo, teléfono, estado y notas). No se envía el contenido de los archivos adjuntos.</li>
+    <li><strong>Límites que aplicamos:</strong> un filtro automático oculta los números de DNI o NIE, de cuenta bancaria (IBAN) y de tarjeta que reconoce antes de que el contenido llegue a los modelos de inteligencia artificial o a Telegram. Los correos que el responsable marca como privados quedan fuera: los asistentes no pueden buscarlos, leerlos ni contestarlos.</li>
+    <li><strong>Finalidad y base jurídica:</strong> atender y organizar nuestra correspondencia y nuestras citas con agilidad: nuestro <strong>interés legítimo</strong> — artículo 6.1.f) del RGPD. Puedes oponerte escribiendo a <a href="mailto:vaia@verisautomatia.com">vaia@verisautomatia.com</a> y marcaremos tus mensajes como privados para gestionarlos sin estos asistentes.</li>
+    <li><strong>Proveedores:</strong> <strong>OpenAI</strong> (OpenAI Ireland Ltd., Irlanda) y <strong>OpenRouter</strong> (OpenRouter, Inc., Estados Unidos), que da acceso a modelos de otros proveedores, actualmente de Anthropic. Ambos actúan como encargados del tratamiento conforme a sus acuerdos de tratamiento de datos. El responsable da las órdenes y recibe las respuestas por <strong>Telegram</strong>, por lo que esos mensajes pueden incluir datos de tu correo.</li>
+    <li><strong>Transferencias internacionales:</strong> estos proveedores pueden tratar los datos fuera del Espacio Económico Europeo, también en Estados Unidos. Los acuerdos de OpenAI y de OpenRouter prevén para ello las <strong>Cláusulas Contractuales Tipo</strong> de la Comisión Europea. Lo relativo a Telegram se explica en el <a href="#transferencias">apartado 6</a>.</li>
+    <li><strong>Intervención humana:</strong> los asistentes pueden redactar una respuesta, pero ningún correo sale sin que el responsable vea el texto y lo apruebe. No tomamos decisiones sobre ti basadas únicamente en un tratamiento automatizado que te produzcan efectos jurídicos o te afecten de modo similar.</li>
+    <li><strong>Respuestas a nuestros correos:</strong> si ya figuras en nuestro registro de contactos y nos escribes, tu mensaje se anota automáticamente en tu ficha y el responsable recibe un aviso por Telegram con tu correo, el asunto y las primeras frases del mensaje, con el mismo filtro de datos. Este paso no utiliza inteligencia artificial.</li>
+  </ul>
 
   <!-- 15 -->
-  <h2 id="cambios">15. Cambios en esta política</h2>
+  <h2 id="menores">15. Menores de edad</h2>
+  <p>Este sitio web y sus servicios están dirigidos a empresas y profesionales. No están destinados a menores de edad y no recogemos datos de menores de forma consciente. Si crees que un menor nos ha facilitado datos personales, contáctanos en <a href="mailto:vaia@verisautomatia.com">vaia@verisautomatia.com</a> y los suprimiremos.</p>
+
+  <!-- 16 -->
+  <h2 id="cambios">16. Cambios en esta política</h2>
   <p>Podemos actualizar esta política de privacidad para adaptarla a cambios normativos, técnicos o en la forma en que tratamos los datos. La versión vigente será siempre la publicada en esta página, con su fecha de última actualización indicada al inicio. Te recomendamos revisarla periódicamente.</p>
 
   <hr>
