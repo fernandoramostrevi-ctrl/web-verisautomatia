@@ -94,7 +94,7 @@
   form.appendChild(send);
 
   var aviso = el('p', 'vchat-aviso');
-  aviso.appendChild(document.createTextNode('Asistente de IA: puede equivocarse. No compartas datos personales. Lo que escribes se procesa con OpenAI y no se guarda. '));
+  aviso.appendChild(document.createTextNode('Asistente de IA: puede equivocarse. No compartas datos personales. '));
   var priv = el('a', null, 'Privacidad');
   priv.href = '/privacidad.html#asistente';
   aviso.appendChild(priv);

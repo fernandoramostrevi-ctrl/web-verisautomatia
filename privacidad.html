@@ -135,7 +135,7 @@
 <main>
   <span class="eyebrow">Información legal</span>
   <h1>Política de Privacidad</h1>
-  <p class="updated">Última actualización: 1 de enero de 2027</p>
+  <p class="updated">Última actualización: 2 de enero de 2027</p>
   <p class="lead">En Veris Automatia tratamos tus datos personales con la misma exigencia que aplicamos a la tecnología que diseñamos: con transparencia, control y trazabilidad. Esta política explica qué datos recogemos a través de este sitio web, con qué finalidad y base jurídica, durante cuánto tiempo los conservamos y cómo puedes ejercer tus derechos.</p>
 
   <!-- ÍNDICE -->
@@ -290,9 +290,9 @@
   <p>El sitio incluye un asistente de chat que responde dudas generales sobre Veris Automatia y sus servicios. Es un sistema automático basado en un modelo de lenguaje: puede equivocarse, y sus respuestas no son una oferta ni un compromiso contractual.</p>
   <ul>
     <li><strong>Qué se trata:</strong> el texto que escribes en el chat y un identificador aleatorio de sesión generado en tu navegador, que no te identifica. <strong>No te pedimos datos personales</strong> y te pedimos que no los incluyas; si quieres que te contactemos, usa el formulario.</li>
-    <li><strong>Cómo se procesa:</strong> tu mensaje se envía por HTTPS, a través de la red de Cloudflare, a la instancia propia de <em>n8n</em>, que aplica filtros automáticos (longitud, límite de mensajes, bloqueo de datos bancarios y claves) y lo remite a <strong>OpenAI</strong> (OpenAI Ireland Ltd., con tratamiento en Estados Unidos) a través de su API para generar la respuesta.</li>
+    <li><strong>Cómo se procesa:</strong> tu mensaje se envía por HTTPS, a través de la red de Cloudflare, a la instancia propia de <em>n8n</em>, que aplica filtros automáticos (longitud, límite de mensajes y bloqueo de datos bancarios y claves), oculta los correos electrónicos, teléfonos y números de DNI o NIE que reconoce y remite el resto del mensaje a <strong>OpenAI</strong> (OpenAI Ireland Ltd., con tratamiento en Estados Unidos) a través de su API para generar la respuesta. Estos filtros no lo reconocen todo: por ejemplo, no ocultan los nombres. Por eso te pedimos que no escribas datos personales. Las respuestas también se revisan de forma automática y, si se detecta en ellas un precio, una cita o un compromiso que no está aprobado, se sustituyen por un texto fijo. Esta revisión tampoco lo detecta todo.</li>
     <li><strong>Finalidad y base jurídica:</strong> responder a tu consulta, a petición tuya — artículo 6.1.b) del RGPD (medidas precontractuales a solicitud del interesado) y nuestro interés legítimo en atender consultas de forma ágil — artículo 6.1.f).</li>
-    <li><strong>Conservación:</strong> no guardamos un historial de las conversaciones. Para dar coherencia a la charla, el servidor mantiene en memoria los últimos mensajes de la sesión, que se pierden al reiniciarse el servicio. Si una petición falla, el registro técnico del error, que puede contener el mensaje, se elimina automáticamente en un plazo aproximado de dos semanas. El contador de mensajes por sesión, que solo contiene el identificador aleatorio, se purga periódicamente.</li>
+    <li><strong>Conservación:</strong> no guardamos un historial de las conversaciones. Para dar coherencia a la charla, el servidor mantiene en memoria los últimos mensajes de la sesión, que se pierden al reiniciarse el servicio. Si una petición falla, el registro técnico del error, que puede contener el mensaje, se elimina automáticamente en un plazo aproximado de dos semanas. Para limitar el número de mensajes guardamos un contador con una huella del identificador aleatorio de la sesión, sin el contenido de los mensajes, que se borra periódicamente.</li>
     <li><strong>OpenAI</strong> trata el contenido como encargado del tratamiento, conforme a sus condiciones para clientes de la API: no lo utiliza para entrenar sus modelos y puede conservarlo hasta 30 días para prestar el servicio y detectar usos abusivos, tras los cuales lo elimina salvo obligación legal de conservarlo. Su tratamiento implica una transferencia internacional de datos (ver apartado 6).</li>
   </ul>
 
