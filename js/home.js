@@ -156,7 +156,10 @@
         msUpdate(); msOpen(false);
       } else {
         st.className = 'form-status err';
-        st.textContent = 'No se pudo enviar. Revisa los datos o escríbenos a vaia@verisautomatia.com';
+        st.textContent = j.motivo === 'no_disponible' ? 'Ahora mismo no podemos recibir tu mensaje. Escríbenos a vaia@verisautomatia.com'
+          : j.motivo === 'limite' ? 'Hemos recibido demasiados mensajes seguidos. Prueba dentro de una hora o escríbenos a vaia@verisautomatia.com'
+          : j.motivo === 'no_valido' ? 'No se pudo enviar. Revisa que tu correo esté bien escrito o escríbenos a vaia@verisautomatia.com'
+          : 'No se pudo enviar. Revisa los datos o escríbenos a vaia@verisautomatia.com';
       }
     }).catch(function(){
       st.className = 'form-status err';
